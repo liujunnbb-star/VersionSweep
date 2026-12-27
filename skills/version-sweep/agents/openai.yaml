@@ -1,0 +1,4 @@
+interface:
+  display_name: "VersionSweep"
+  short_description: "Find old versions and duplicate files, then archive safely"
+  default_prompt: "Use $version-sweep to find old versions and duplicate files in this folder, recommend what to keep, and show the dry-run archive plan before moving anything."

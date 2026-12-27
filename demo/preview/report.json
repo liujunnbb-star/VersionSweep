@@ -1,0 +1,167 @@
+{
+  "root": "workspace",
+  "summary": {
+    "files_scanned": 9,
+    "groups": 3,
+    "duplicates": 2,
+    "warnings": 6,
+    "infos": 0,
+    "archive_candidates": 4
+  },
+  "groups": [
+    {
+      "base": "notes.txt",
+      "files": [
+        {
+          "path": "notes.txt",
+          "size": 22,
+          "mtime": 1767232860,
+          "mtime_iso": "2026-01-01 10:01:00",
+          "sha256": "5f417d23cf576f01fb005f3ce05b5202b242ffcfcd72c6707662a596217c85f5",
+          "keep": true
+        },
+        {
+          "path": "notes_backup.txt",
+          "size": 22,
+          "mtime": 1767232800,
+          "mtime_iso": "2026-01-01 10:00:00",
+          "sha256": "5f417d23cf576f01fb005f3ce05b5202b242ffcfcd72c6707662a596217c85f5",
+          "keep": false
+        }
+      ],
+      "recommended_keep": "notes.txt"
+    },
+    {
+      "base": "paper.md",
+      "files": [
+        {
+          "path": "paper_final.md",
+          "size": 38,
+          "mtime": 1767232920,
+          "mtime_iso": "2026-01-01 10:02:00",
+          "sha256": "a5a6b2ce072df2d6704fb897983890e94e2d3bef0d2dcb83020635c1366eb101",
+          "keep": true
+        },
+        {
+          "path": "paper_old.md",
+          "size": 37,
+          "mtime": 1767232860,
+          "mtime_iso": "2026-01-01 10:01:00",
+          "sha256": "a3399ff967f17e727c1f461e02a65be340b97bd05b6a23f1c550d9bbb9d2fb5a",
+          "keep": false
+        },
+        {
+          "path": "paper_v1.md",
+          "size": 36,
+          "mtime": 1767232800,
+          "mtime_iso": "2026-01-01 10:00:00",
+          "sha256": "9050049a3bfbf9eb3f4a7379e9f61216084726b8e64dcc961052f6dfccd9ab9c",
+          "keep": false
+        }
+      ],
+      "recommended_keep": "paper_final.md"
+    },
+    {
+      "base": "report.pdf",
+      "files": [
+        {
+          "path": "report_old.pdf",
+          "size": 25,
+          "mtime": 1767232800,
+          "mtime_iso": "2026-01-01 10:00:00",
+          "sha256": "f386dd0c81752135148a8357123d44072d9525183a5e68691657eea9687e40c2",
+          "keep": true
+        }
+      ],
+      "recommended_keep": "report_old.pdf"
+    }
+  ],
+  "duplicates": [
+    {
+      "sha256": "1eb42bccfb377830c0c4d6c17a5443ed3ae9fa7c96defff9357f14e205156d0f",
+      "files": [
+        "data.csv",
+        "数据_副本.csv"
+      ],
+      "keep": "data.csv"
+    },
+    {
+      "sha256": "5f417d23cf576f01fb005f3ce05b5202b242ffcfcd72c6707662a596217c85f5",
+      "files": [
+        "notes.txt",
+        "notes_backup.txt"
+      ],
+      "keep": "notes.txt"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "WARN",
+      "code": "DUPLICATE_CONTENT",
+      "file": "notes_backup.txt",
+      "message": "identical content to 'notes.txt'",
+      "hint": "Remove or archive the duplicate; keep one authoritative copy."
+    },
+    {
+      "severity": "WARN",
+      "code": "OLD_VERSION",
+      "file": "notes_backup.txt",
+      "message": "older version in group 'notes.txt' (keeping 'notes.txt')",
+      "hint": "Archive the older version or confirm it is still the authoritative copy."
+    },
+    {
+      "severity": "WARN",
+      "code": "OLD_VERSION",
+      "file": "paper_old.md",
+      "message": "older version in group 'paper.md' (keeping 'paper_final.md')",
+      "hint": "Archive the older version or confirm it is still the authoritative copy."
+    },
+    {
+      "severity": "WARN",
+      "code": "OLD_VERSION",
+      "file": "paper_v1.md",
+      "message": "older version in group 'paper.md' (keeping 'paper_final.md')",
+      "hint": "Archive the older version or confirm it is still the authoritative copy."
+    },
+    {
+      "severity": "WARN",
+      "code": "BACKUP_FILE",
+      "file": "report_old.pdf",
+      "message": "filename looks like a version/backup copy but no other version was found; review manually",
+      "hint": "Rename it if it is current, or archive it if it is an old copy."
+    },
+    {
+      "severity": "WARN",
+      "code": "DUPLICATE_CONTENT",
+      "file": "数据_副本.csv",
+      "message": "identical content to 'data.csv'",
+      "hint": "Remove or archive the duplicate; keep one authoritative copy."
+    }
+  ],
+  "plan": [
+    {
+      "path": "notes_backup.txt",
+      "reason": "older version in group 'notes.txt' (keeping 'notes.txt')",
+      "sha256": "5f417d23cf576f01fb005f3ce05b5202b242ffcfcd72c6707662a596217c85f5",
+      "size": 22
+    },
+    {
+      "path": "paper_old.md",
+      "reason": "older version in group 'paper.md' (keeping 'paper_final.md')",
+      "sha256": "a3399ff967f17e727c1f461e02a65be340b97bd05b6a23f1c550d9bbb9d2fb5a",
+      "size": 37
+    },
+    {
+      "path": "paper_v1.md",
+      "reason": "older version in group 'paper.md' (keeping 'paper_final.md')",
+      "sha256": "9050049a3bfbf9eb3f4a7379e9f61216084726b8e64dcc961052f6dfccd9ab9c",
+      "size": 36
+    },
+    {
+      "path": "数据_副本.csv",
+      "reason": "identical content to 'data.csv'",
+      "sha256": "1eb42bccfb377830c0c4d6c17a5443ed3ae9fa7c96defff9357f14e205156d0f",
+      "size": 9
+    }
+  ]
+}
